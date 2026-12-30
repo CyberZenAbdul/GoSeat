@@ -1,0 +1,6 @@
+{
+  "name": "GoSeat — Indian Railway Reservation Platform",
+  "description": "Your Journey, Your Seat. Search Indian Railways trains, explore interactive class-specific coach and berth layouts, manage passengers, book tickets, and track PNR and live train status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
